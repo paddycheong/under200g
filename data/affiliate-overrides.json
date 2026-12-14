@@ -40,5 +40,17 @@
     "partner": "AliExpress",
     "label": "AliExpress Sample Sourcing (Personal Affiliate)",
     "matchType": "sourcing_portal"
+  },
+  "ae-014": {
+    "url": "https://s.click.aliexpress.com/e/_c3ptmGH7",
+    "partner": "AliExpress",
+    "label": "AliExpress Similar Sample — Drop #014",
+    "matchType": "similar_affiliate"
+  },
+  "ae-010": {
+    "url": "https://s.click.aliexpress.com/e/_c3nzVQm9",
+    "partner": "AliExpress",
+    "label": "AliExpress Similar Sample — Drop #010",
+    "matchType": "similar_affiliate"
   }
 }
