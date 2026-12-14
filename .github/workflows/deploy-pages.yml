@@ -39,7 +39,7 @@ jobs:
           NEXT_PUBLIC_SITE_URL: https://under200g.dpdns.org
           NEXT_PUBLIC_SITE_EMAIL: ${{ vars.NEXT_PUBLIC_SITE_EMAIL }}
           NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID }}
-          NEXT_PUBLIC_FORM_ENDPOINT: ${{ vars.NEXT_PUBLIC_FORM_ENDPOINT }}
+          NEXT_PUBLIC_FORM_ENDPOINT: ${{ vars.NEXT_PUBLIC_FORM_ENDPOINT || 'https://formspree.io/f/xljnngzn' }}
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

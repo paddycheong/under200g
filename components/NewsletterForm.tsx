@@ -51,14 +51,19 @@ export function NewsletterForm({
 
     try {
       const formEndpoint =
-        process.env.NEXT_PUBLIC_FORM_ENDPOINT?.trim() || "/api/subscribe";
+        process.env.NEXT_PUBLIC_FORM_ENDPOINT?.trim() ||
+        "https://formspree.io/f/xljnngzn";
       const response = await fetch(formEndpoint, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
-        body: JSON.stringify({ email: trimmed, source }),
+        body: JSON.stringify({
+          email: trimmed,
+          source,
+          _subject: "New Under200g Friday Radar Subscriber",
+        }),
       });
 
       const contentType = response.headers.get("content-type") ?? "";
@@ -67,12 +72,17 @@ export function NewsletterForm({
             ok?: boolean;
             message?: string;
             error?: string;
+            errors?: { message?: string }[];
           })
         : { ok: response.ok };
 
       if (!response.ok || data.ok === false) {
         setStatus("error");
-        setFeedback(data.error ?? t.newsletter.genericError);
+        setFeedback(
+          data.error ??
+            data.errors?.[0]?.message ??
+            t.newsletter.genericError
+        );
         return;
       }
 
