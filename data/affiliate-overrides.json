@@ -34,5 +34,11 @@
     "partner": "Zendrop",
     "label": "Zendrop Fast US Fulfillment (Personal Affiliate)",
     "matchType": "sourcing_portal"
+  },
+  "aliexpress-home": {
+    "url": "https://s.click.aliexpress.com/e/_c2JT9U41",
+    "partner": "AliExpress",
+    "label": "AliExpress Sample Sourcing (Personal Affiliate)",
+    "matchType": "sourcing_portal"
   }
 }
