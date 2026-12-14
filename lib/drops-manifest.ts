@@ -2,9 +2,17 @@
 // Bundles content/drops/*.json for edge/Workers runtimes without a local filesystem.
 import type { DropProduct } from "./types";
 import drop0 from "@/content/drops/010-kinetic-turbine-car-vent-spinner.json";
-import drop1 from "@/content/drops/014-mechanical-keycap-fidget-keychain.json";
+import drop1 from "@/content/drops/012-cat-tongue-silicone-finger-comb.json";
+import drop2 from "@/content/drops/013-magnetic-weighted-cable-anchor-blocks.json";
+import drop3 from "@/content/drops/014-mechanical-keycap-fidget-keychain.json";
+import drop4 from "@/content/drops/015-magnetic-silicone-snack-seal-clips.json";
+import drop5 from "@/content/drops/016-multi-layer-screw-annoying-prank-gift-box.json";
 
 export const BUNDLED_DROPS: DropProduct[] = [
   drop0 as unknown as DropProduct,
   drop1 as unknown as DropProduct,
+  drop2 as unknown as DropProduct,
+  drop3 as unknown as DropProduct,
+  drop4 as unknown as DropProduct,
+  drop5 as unknown as DropProduct,
 ];

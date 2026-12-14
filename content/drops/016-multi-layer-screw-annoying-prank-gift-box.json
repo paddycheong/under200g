@@ -1,0 +1,66 @@
+{
+  "id": "016",
+  "slug": "multi-layer-screw-annoying-prank-gift-box",
+  "title": "Multi-Layer 20-Screw Annoying Prank Gift Box",
+  "shortSummary": "Infuriatingly funny cash and gift-card prank vault sealed with 20 plastic bolts and a hidden bow-mounted screwdriver.",
+  "category": "Gift & Prank",
+  "saturation": "Early",
+  "imageUrl": "/images/drops/016-multi-layer-screw-annoying-prank-gift-box.jpg",
+  "photoSource": "nano_banana_ref",
+  "sopScore": 88,
+  "sourcingChannel": "Weekly Radar Scout (2026-12-07)",
+  "gallery": [],
+  "publishedAt": "2026-12-12T14:00:00Z",
+  "highlights": ["Viral Gift-Card Prank", "Under $5 Landed", "3-Pack Party Bundle"],
+  "specs": {
+    "weightGrams": 78,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 234,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.65,
+    "estShippingUsd": 3.15,
+    "estLandedCostUsd": 4.8,
+    "estBundleLandedCostUsd": 8.7,
+    "recommendedBundlePriceUsd": 26.99,
+    "estGrossMarginUsd": 18.29
+  },
+  "intelligence": {
+    "chinaSignal": "Mass-produced injection-molded and smooth dual-tone variants are scaling across Chinese gift factories at a fraction of hobbyist 3D-print costs. Western demand is currently concentrated on pricey $20+ single Etsy listings, leaving fast-ship multi-pack prank bundles wide open.",
+    "bundleHack": "Shoppers rarely prank just one friend during birthdays, holidays, or office exchanges. Bundle as a '3-Pack Ultimate Prank Vault Set' (3 vibrant colorways with hidden bow screwdrivers, $8.70 est. bundle landed) retailing at $26.99 for $18.29 gross margin.",
+    "riskCheck": "Hollow lightweight ABS/PLA plastic—zero battery, zero liquid, zero magnet, and zero IP trademarks when sourced in unbranded solid or matte dual-tone shells. Verify smooth bolt thread tolerances via a quick supplier video before scaling.",
+    "viralHookScript": "[0–3s Close-up: hands lift decorative bow, pull hidden plastic screwdriver out from underneath, and start frantically unscrewing 20 tiny bolts while friend laughs off-camera]\nText Overlay: \"Put a $50 bill inside 20 screws so my brother has to earn his birthday gift...\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-016",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-016"
+  },
+  "translations": {
+    "es": {
+      "title": "Caja de Regalo Broma con 20 Tornillos y Destornillador Oculto",
+      "shortSummary": "Divertida caja de broma para dinero o tarjetas de regalo sellada con 20 tornillos plásticos y un destornillador escondido bajo el lazo.",
+      "highlights": ["Broma Viral de Regalo", "Bajo $5 Puesto", "Pack Fiesta 3 uds."],
+      "intelligence": {
+        "chinaSignal": "Las versiones moldeadas por inyección en dos tonos mate ya se fabrican en masa en China a una fracción del costo de impresión 3D. En Occidente solo hay vendedores caros en Etsy a más de $20 por unidad, dejando libre el formato multipack.",
+        "bundleHack": "Nadie gasta una broma a un solo amigo en cumpleaños o fiestas de oficina. Véndelo como 'Set Broma Definitivo de 3 Cajas' (3 colores con destornillador oculto bajo el lazo, ~$8.70 puesto) a $26.99 para $18.29 de margen bruto.",
+        "riskCheck": "Plástico ABS/PLA ligero y hueco: cero batería, cero líquido, cero imán y cero marcas registradas en acabados lisos. Pide un video corto de fábrica verificando que los tornillos giren suave sin atascarse.",
+        "viralHookScript": "[0–3s Primer plano: unas manos levantan el lazo decorativo, sacan el destornillador oculto y empiezan a desatornillar 20 tornillos entre risas]\nText Overlay: \"Put a $50 bill inside 20 screws so my brother has to earn his birthday gift...\""
+      }
+    },
+    "zh": {
+      "title": "20 颗螺丝多层整蛊惊喜礼盒",
+      "shortSummary": "把现金或礼品卡锁在 20 颗塑料螺丝里的爆笑整蛊盒，拆开顶部蝴蝶结竟藏着迷你螺丝刀，生日与派对短视频传播力极强。",
+      "highlights": ["生日整蛊爆款", "$5 以内单件到手", "派对 3 件套"],
+      "intelligence": {
+        "chinaSignal": "国内礼盒工厂已将原本粗糙的 3D 打印款升级为顺滑双色注塑量产版，出厂成本骤降。目前欧美需求集中在 Etsy 上 $20+ 的昂贵单盒，高性价比 3 件整蛊套装几乎无人做。",
+        "bundleHack": "生日、节日、公司交换礼物没人只整蛊一个朋友。打包成「3 色终极整蛊礼盒套装」（红金/祖母绿/黑银，每盒蝴蝶结下均暗藏迷你螺丝刀），3 件合包到手约 $8.70，卖 $26.99 毛利高达 $18.29。",
+        "riskCheck": "中空轻质 ABS/PLA 塑料材质，零电池、零液体、零磁铁、无品牌 IP 风险。大批量出单前让供应商拍一条 5 秒拧螺丝视频，确认螺纹顺滑不卡死即可。",
+        "viralHookScript": "[0–3s 特写镜头：拆下礼盒顶部的蝴蝶结露出暗藏迷你螺丝刀，开始疯狂拧 20 颗小螺丝，镜头外朋友笑到停不下来]\nText Overlay: \"Put a $50 bill inside 20 screws so my brother has to earn his birthday gift...\""
+      }
+    }
+  }
+}

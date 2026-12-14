@@ -197,6 +197,19 @@ export const AFFILIATE_LINKS: Record<string, AffiliateTarget> = {
     label: "AliExpress — Drop #015",
     matchType: "search_fallback",
   },
+
+  "cj-016": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #016",
+    matchType: "sourcing_portal",
+  },
+  "ae-016": {
+    url: "https://www.aliexpress.com/w/wholesale-annoying-gift-box-screw-prank.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #016",
+    matchType: "search_fallback",
+  },
 };
 
 function getEnvGlobalUrl(key: GlobalAffiliateKey): string | null {

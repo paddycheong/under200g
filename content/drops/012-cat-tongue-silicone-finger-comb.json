@@ -1,0 +1,64 @@
+{
+  "id": "012",
+  "slug": "cat-tongue-silicone-finger-comb",
+  "title": "Barbed Cat-Tongue Silicone Finger Groomer",
+  "shortSummary": "Wearable soft-silicone comb mimicking real feline tongue papillae for instant purr reactions and low-cost 3-pack pet bundles.",
+  "category": "Pet Quirks",
+  "saturation": "Untapped",
+  "imageUrl": "/images/drops/012-cat-tongue-silicone-finger-comb.jpg",
+  "photoSource": "nano_banana_ref",
+  "gallery": [],
+  "publishedAt": "2026-12-02T14:00:00Z",
+  "highlights": ["Instant Pet Reaction", "Under $4 Landed", "Multi-Room 3-Pack"],
+  "specs": {
+    "weightGrams": 26,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 78,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.15,
+    "estShippingUsd": 2.75,
+    "estLandedCostUsd": 3.9,
+    "estBundleLandedCostUsd": 6.2,
+    "recommendedBundlePriceUsd": 22.99,
+    "estGrossMarginUsd": 16.79
+  },
+  "intelligence": {
+    "chinaSignal": "Over 850k likes on Douyin cat-owner reaction videos showing stubborn cats immediately leaning into the barbed silicone texture. Western pet brands only push oversized $25 brush paddles, leaving the ultra-lightweight wearable finger-sleeve form factor wide open.",
+    "bundleHack": "Cat owners rarely keep grooming tools in just one room. Position as a '3-Pack Home Grooming Bundle' (Couch + Bedside + Travel, 3 muted colorways, 78g total). Estimated bundle landed cost is just $6.20, unlocking $16.79 gross margin at $22.99.",
+    "riskCheck": "Single-piece food-grade molded silicone. Indestructible in poly mailers, zero batteries, zero liquids, zero sharp pins that trigger injury refunds. Avoid any veterinary or dermatological health claims in ad copy—keep positioning strictly playful grooming and bonding.",
+    "viralHookScript": "[0–3s Close-up on grumpy cat squinting and immediately purring loud as finger comb glides across cheeks]\nText Overlay: \"Turns out my cat hated brushes because they didn't feel like another cat's tongue...\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-012",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-012"
+  },
+  "translations": {
+    "es": {
+      "title": "Peine Dactilar de Silicona Tipo Lengua de Gato",
+      "shortSummary": "Dedo de silicona suave que imita las papilas reales de la lengua felina para provocar ronroneos instantáneos en packs económicos de 3 uds.",
+      "highlights": ["Reacción Instantánea", "Bajo $4 Puesto", "Pack 3 Habitaciones"],
+      "intelligence": {
+        "chinaSignal": "Más de 850k likes en videos de reacciones de gatos en Douyin donde felinos gruñones se inclinan al instante hacia la textura de silicona. En Occidente solo venden cepillos enormes de $25, dejando libre el formato ultraligero de dedal.",
+        "bundleHack": "Los dueños de gatos nunca guardan un cepillo en una sola habitación. Véndelo como 'Pack de 3 para Casa y Viaje' (Sofá + Cama + Bolso, 78g totales). El costo puesto combinado ronda $6.20, dejando $16.79 de margen bruto a $22.99.",
+        "riskCheck": "Silicona grado alimenticio moldeada en una sola pieza. Irrompible en bolsa postal, cero baterías, cero líquidos y sin púas metálicas. Evita promesas veterinarias en los anuncios; enfócalo solo en juego y vínculo.",
+        "viralHookScript": "[0–3s Primer plano de un gato serio cerrando los ojos y ronroneando fuerte mientras el dedal le acaricia las mejillas]\nText Overlay: \"Turns out my cat hated brushes because they didn't feel like another cat's tongue...\""
+      }
+    },
+    "zh": {
+      "title": "仿猫舌倒刺硅胶指套撸猫梳",
+      "shortSummary": "佩戴在手指上的食品级软硅胶撸猫指套，模拟真实猫舌倒刺触感，一秒触发猫咪闭眼呼噜，天然适配 3 件家庭装。",
+      "highlights": ["猫咪一秒上头", "$4 以内超低到手", "客厅卧室 3 件套"],
+      "intelligence": {
+        "chinaSignal": "抖音铲屎官实拍视频累计点赞超 85 万，平时抗拒梳毛的高冷猫一碰到仿猫舌硅胶颗粒立刻主动蹭脸呼噜。欧美宠物品牌清一色在卖 $25 的笨重塑料梳板，极轻便携的指套形态几乎处于空白。",
+        "bundleHack": "养猫家庭通常客厅、床头、出门包都会各放一个。包装成「3 件全屋撸猫套装」（莫兰迪三色，总重仅 78g），合包到手成本仅约 $6.20，定价 $22.99 即可实现 $16.79 毛利。",
+        "riskCheck": "一体成型食品级软硅胶，快递袋运输零破损风险，零电池、零液体、无锋利金属针齿，不会引发划伤客诉。广告文案切勿宣称医疗或皮肤病疗效，聚焦趣味互动与陪伴即可。",
+        "viralHookScript": "[0–3s 特写镜头：一脸嫌弃的猫咪在硅胶指套划过脸颊的瞬间眯眼大声呼噜]\nText Overlay: \"Turns out my cat hated brushes because they didn't feel like another cat's tongue...\""
+      }
+    }
+  }
+}

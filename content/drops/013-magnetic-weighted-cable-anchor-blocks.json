@@ -1,0 +1,64 @@
+{
+  "id": "013",
+  "slug": "magnetic-weighted-cable-anchor-blocks",
+  "title": "Modular Magnetic Desk Cable Anchor Blocks",
+  "shortSummary": "Machined matte alloy cord anchors with snap-in magnetic channels that stop USB-C cables from slipping behind desks.",
+  "category": "Desk & EDC",
+  "saturation": "Early",
+  "imageUrl": "/images/drops/013-magnetic-weighted-cable-anchor-blocks.jpg",
+  "photoSource": "nano_banana_ref",
+  "gallery": [],
+  "publishedAt": "2026-12-04T14:00:00Z",
+  "highlights": ["Satisfying Snap", "WFH Desk Upgrade", "3-Piece Setup Pack"],
+  "specs": {
+    "weightGrams": 42,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 126,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": true,
+    "estProductCostUsd": 2.1,
+    "estShippingUsd": 3.4,
+    "estLandedCostUsd": 5.5,
+    "estBundleLandedCostUsd": 9.4,
+    "recommendedBundlePriceUsd": 27.99,
+    "estGrossMarginUsd": 18.59
+  },
+  "intelligence": {
+    "chinaSignal": "Exploding across Xiaohongshu minimalist desk-makeover carousels (400k+ saves in 21 days) as the sleek upgrade over cheap peel-and-stick rubber cord clips. Early US Amazon listings are dominated by bulky silicone pads with low visual appeal.",
+    "bundleHack": "Nobody fixes just one cable. Offer a 'Complete 3-Zone Desk Kit' (Laptop + Phone + Nightstand, 3 anodized blocks totaling 126g). Bundling pushes AOV to $27.99 against an estimated $9.40 landed cost, clearing $18.59 gross margin while staying well under 200g.",
+    "riskCheck": "Contains small embedded neodymium magnets inside an anodized aluminum body. Select a dedicated magnetic small-packet shipping line (adds ~$0.40/order). No battery, no electronics, no adhesive residue complaints when paired with reusable nano-gel bases.",
+    "viralHookScript": "[0–3s Side-angle shot: loose charger cord sliding off desk, then cut to crisp one-handed magnetic SNAP into the alloy block]\nText Overlay: \"Why are we still fishing charging cables off the floor in 2026?\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-013",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-013"
+  },
+  "translations": {
+    "es": {
+      "title": "Bloques Magnéticos de Aleación para Cables de Escritorio",
+      "shortSummary": "Anclajes mecanizados de aluminio mate con canal magnético de encaje rápido que evitan que los cables USB-C caigan detrás del escritorio.",
+      "highlights": ["Encaje Magnético", "Mejora de Escritorio", "Kit de 3 Zonas"],
+      "intelligence": {
+        "chinaSignal": "Viral en galerías de escritorios minimalistas en Xiaohongshu (400k+ guardados en 21 días) como la mejora elegante frente a los clips baratos de goma. En Amazon EE.UU. aún dominan almohadillas de silicona voluminosas y poco estéticas.",
+        "bundleHack": "Nadie ordena un solo cable. Véndelo como 'Kit Completo de 3 Zonas' (Portátil + Teléfono + Mesita, 3 bloques anodizados de 126g totales). Eleva el ticket a $27.99 frente a $9.40 de costo puesto, logrando $18.59 de margen bruto.",
+        "riskCheck": "Contiene pequeños imanes de neodimio dentro de aluminio anodizado. Usa línea aérea magnética (aprox. +$0.40/pedido). Sin batería ni electrónica, y sin residuos de pegamento gracias a bases de nanogel reutilizables.",
+        "viralHookScript": "[0–3s Plano lateral: un cable cayendo al suelo y corte al clic magnético con una sola mano dentro del bloque metálico]\nText Overlay: \"Why are we still fishing charging cables off the floor in 2026?\""
+      }
+    },
+    "zh": {
+      "title": "CNC 阳极氧化铝磁吸桌面理线块",
+      "shortSummary": "极简磨砂铝合金配重理线座，内置一秒吸附磁力卡槽，彻底告别 Type-C 充电线滑落桌底的烦恼。",
+      "highlights": ["清脆磁吸手感", "极简桌搭刚需", "三区域 3 件套"],
+      "intelligence": {
+        "chinaSignal": "小红书极简桌搭改造笔记 21 天收藏破 40 万，成为替代廉价背胶橡胶线扣的新晋桌面颜值件。欧美亚马逊目前仍以丑陋的硅胶大排扣为主，金属工业风美学几乎没有强竞争者。",
+        "bundleHack": "没人只理一根线。直接卖「全屋 3 区域理线套装」（电脑桌 + 手机线 + 床头柜，3 枚阳极氧化铝块合计仅 126g），合包到手约 $9.40，定价 $27.99 净留 $18.59 毛利。",
+        "riskCheck": "铝合金机身内嵌微型钕磁铁，履约时务必勾选弱磁航空小包专线（每单约增 $0.40）。零电池、零电子元件，搭配可水洗无痕纳米胶底垫可避免伤桌面客诉。",
+        "viralHookScript": "[0–3s 桌面侧视角：松散的充电线滑落桌下，紧接画面切换单手将编织线清脆“咔哒”磁吸回金属理线块]\nText Overlay: \"Why are we still fishing charging cables off the floor in 2026?\""
+      }
+    }
+  }
+}
