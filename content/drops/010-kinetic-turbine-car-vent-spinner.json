@@ -1,0 +1,64 @@
+{
+  "id": "010",
+  "slug": "kinetic-turbine-car-vent-spinner",
+  "title": "Alloy Micro-Turbine Car Vent Kinetic Spinner",
+  "shortSummary": "Dry brushed-metal mini jet turbine powered purely by car AC airflow—zero perfume liquid, high perceived luxury, easy twin-vent bundle.",
+  "category": "Car & Home",
+  "saturation": "Untapped",
+  "imageUrl": "/images/drops/010-kinetic-turbine-car-vent-spinner.jpg",
+  "photoSource": "nano_banana_ref",
+  "gallery": [],
+  "publishedAt": "2026-11-26T14:00:00Z",
+  "highlights": ["Highest Gross Margin", "Airflow Powered", "Twin-Vent 2-Pack"],
+  "specs": {
+    "weightGrams": 54,
+    "bundlePackSize": 2,
+    "bundleWeightGrams": 108,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 2.65,
+    "estShippingUsd": 3.15,
+    "estLandedCostUsd": 5.8,
+    "estBundleLandedCostUsd": 8.8,
+    "recommendedBundlePriceUsd": 29.99,
+    "estGrossMarginUsd": 21.19
+  },
+  "intelligence": {
+    "chinaSignal": "Trending heavily in Douyin car-mod and minimalist cockpit channels (620k+ likes in 18 days). Most Western sellers still pitch cheap plastic propeller air fresheners with leaking scent pads; this dry CNC-style gunmetal turbine reads like a $40 cockpit upgrade.",
+    "bundleHack": "Cars have paired center vents—one turbine looks asymmetrical. Sell strictly as a 'Twin-Jet Cockpit Pair (2-Pack)' so both center vents spin in sync. At 108g total and $8.80 combined landed cost, $29.99 retail yields $21.19 gross margin.",
+    "riskCheck": "Machined zinc/aluminum alloy with low-friction micro bearing and soft silicone vent clip. Strictly order the DRY kinetic version (exclude fragrance oil vials/tablets) to keep zero liquid/chemical customs clearance and avoid scent-allergy returns. Never use automaker logos.",
+    "viralHookScript": "[0–3s Dashboard POV: fingers turn car AC dial from 0 to 4 as twin metallic jet turbines spool up instantly with a subtle metallic shimmer]\nText Overlay: \"The cheapest interior mod that makes every passenger ask what car kit this is.\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-010",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-010"
+  },
+  "translations": {
+    "es": {
+      "title": "Micro-Turbina Cinética de Aleación para Rejilla de Auto",
+      "shortSummary": "Mini turbina metálica cepillada impulsada únicamente por el aire acondicionado del auto: cero perfume líquido, alto valor percibido y pack doble natural.",
+      "highlights": ["Mayor Margen Bruto", "Impulsada por Aire", "Par Doble 2 uds."],
+      "intelligence": {
+        "chinaSignal": "Tendencia fuerte en canales de tuning y cabinas minimalistas en Douyin (620k+ likes en 18 días). La mayoría de tiendas occidentales aún venden hélices plásticas baratas con pastillas de aroma que gotean; esta turbina metálica estilo CNC parece una mejora de cabina de $40.",
+        "bundleHack": "Los autos tienen salidas centrales dobles: una sola turbina se ve asimétrica. Véndelo estrictamente como 'Par Doble de Cabina Jet (Pack de 2)' para que ambas giren en sincronía. Con 108g totales y $8.80 de costo puesto combinado, un precio de $29.99 deja $21.19 de margen bruto.",
+        "riskCheck": "Aleación de zinc/aluminio mecanizada con micro-rodamiento de baja fricción y pinza de silicona suave. Pide estrictamente la versión cinética SECA (sin frascos ni tabletas de perfume) para mantener despacho sin líquidos y evitar devoluciones por alergias. Nunca uses logos de marcas de autos.",
+        "viralHookScript": "[0–3s POV del tablero: los dedos giran el dial del aire acondicionado de 0 a 4 mientras las dos turbinas metálicas aceleran al instante con un brillo metálico sutil]\nText Overlay: \"The cheapest interior mod that makes every passenger ask what car kit this is.\""
+      }
+    },
+    "zh": {
+      "title": "合金微型航空涡轮出风口旋转摆件",
+      "shortSummary": "纯空调气流驱动的拉丝金属微型喷气涡轮，无香薰液体更易清关，质感堪比高价改装件，天然适合双出风口两件套。",
+      "highlights": ["最高组合毛利", "纯气流驱动", "双出风口 2 件套"],
+      "intelligence": {
+        "chinaSignal": "抖音汽车改装与极简座舱频道持续刷屏（18 天累计点赞 62 万+）。欧美多数卖家还在推廉价塑料小风扇香薰片，既易漏液又显得廉价；这款 CNC 枪灰金属涡轮视觉上像 $40 的座舱改装件。",
+        "bundleHack": "汽车中控通常是对称双出风口，只装一个显得单薄。直接主打「双引擎座舱同步套装（2 件装）」，开空调时左右双涡轮同步加速旋转。两件总重仅 108g，合包到手成本 $8.80，定价 $29.99 毛利高达 $21.19。",
+        "riskCheck": "CNC 锌/铝合金机身配低阻力微型轴承与软硅胶出风口夹。下单务必强调只要「纯干燥无香片版本」（剔除香薰油瓶与香片），确保零液体普货快速清关并杜绝香味过敏退货；切勿带任何车企 Logo。",
+        "viralHookScript": "[0–3s 驾驶舱主视角：手指将空调风量旋钮从 0 拧到 4，双金属喷气涡轮瞬间高速起转并折射细腻金属光泽]\nText Overlay: \"The cheapest interior mod that makes every passenger ask what car kit this is.\""
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+    "id":  "013",
+    "slug":  "magnetic-weighted-cable-anchor-blocks",
+    "title":  "Modular Magnetic Desk Cable Anchor Blocks",
+    "shortSummary":  "Machined matte alloy cord anchors with snap-in magnetic channels that stop USB-C cables from slipping behind desks.",
+    "category":  "Desk \u0026 EDC",
+    "saturation":  "Early",
+    "imageUrl":  "/images/drops/013-magnetic-weighted-cable-anchor-blocks.jpg",
+    "gallery":  [
+
+                ],
+    "publishedAt":  "2026-12-04T14:00:00Z",
+    "highlights":  [
+                       "Satisfying Snap",
+                       "WFH Desk Upgrade",
+                       "3-Piece Setup Pack"
+                   ],
+    "specs":  {
+                  "weightGrams":  42,
+                  "bundlePackSize":  3,
+                  "bundleWeightGrams":  126,
+                  "hasBattery":  false,
+                  "hasLiquid":  false,
+                  "hasMagnet":  true,
+                  "estProductCostUsd":  2.1,
+                  "estShippingUsd":  3.4,
+                  "estLandedCostUsd":  5.5,
+                  "estBundleLandedCostUsd":  9.4,
+                  "recommendedBundlePriceUsd":  27.99,
+                  "estGrossMarginUsd":  18.59
+              },
+    "intelligence":  {
+                         "chinaSignal":  "Exploding across Xiaohongshu minimalist desk-makeover carousels (400k+ saves in 21 days) as the sleek upgrade over cheap peel-and-stick rubber cord clips. Early US Amazon listings are dominated by bulky silicone pads with low visual appeal.",
+                         "bundleHack":  "Nobody fixes just one cable. Offer a \u0027Complete 3-Zone Desk Kit\u0027 (Laptop + Phone + Nightstand, 3 anodized blocks totaling 126g). Bundling pushes AOV to $27.99 against an estimated $9.40 landed cost, clearing $18.59 gross margin while staying well under 200g.",
+                         "riskCheck":  "Contains small embedded neodymium magnets inside an anodized aluminum body. Select a dedicated magnetic small-packet shipping line (adds ~$0.40/order). No battery, no electronics, no adhesive residue complaints when paired with reusable nano-gel bases.",
+                         "viralHookScript":  "[0鈥?s Side-angle shot: loose charger cord sliding off desk, then cut to crisp one-handed magnetic SNAP into the alloy block]\nText Overlay: \"Why are we still fishing charging cables off the floor in 2026?\""
+                     },
+    "affiliateSlugs":  {
+                           "cj":  "cj-013",
+                           "zendrop":  "zendrop",
+                           "autods":  "autods",
+                           "minea":  "minea",
+                           "aliexpress":  "ae-013"
+                       },
+    "photoSource":  "real_photo"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "014",
+  "slug": "mechanical-keycap-fidget-keychain",
+  "title": "Clicky Mechanical Keycap Fidget Keychain",
+  "shortSummary": "Pocket-sized 4-key tactile keyboard switch fidget built for close-mic ASMR hooks and 3-pack mystery desk bundles.",
+  "category": "Desk & EDC",
+  "saturation": "Untapped",
+  "imageUrl": "/images/drops/014-mechanical-keycap-fidget-keychain.jpg",
+  "photoSource": "nano_banana_ref",
+  "gallery": [],
+  "publishedAt": "2026-12-06T14:00:00Z",
+  "highlights": ["ASMR Click Hook", "3-Pack Mystery Bundle", "18g Ultra-Light"],
+  "specs": {
+    "weightGrams": 18,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 54,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.8,
+    "estShippingUsd": 3.0,
+    "estLandedCostUsd": 4.8,
+    "estBundleLandedCostUsd": 7.5,
+    "recommendedBundlePriceUsd": 24.99,
+    "estGrossMarginUsd": 17.49
+  },
+  "intelligence": {
+    "chinaSignal": "Over 1.2M+ combined likes across multiple Douyin desk-setup and study-tok clips in the past 14 days. Western novelty stores still only stock generic single-key opaque cubes, leaving frosted translucent 4-key linear/clicky switch bars almost completely untapped.",
+    "bundleHack": "Selling one unit at $9.99 destroys paid ad ROI and caps organic revenue. Merchandize it as a '3-Pack Desk Switch Mystery Set' (Clicky Blue + Tactile Brown + Silent Linear + spare translucent keycaps). Combined landed cost sits around $7.50 for 54g total weight—retailing cleanly at $24.99 for $17.49 gross margin.",
+    "riskCheck": "Pure ABS housing plus standard unbranded mechanical switch stem. Zero battery, zero liquid, zero magnet, negligible transit breakage. Avoid licensed anime or brand-logo keycaps; stick strictly to frosted smoke, crystal clear, or minimalist pastel industrial molds.",
+    "viralHookScript": "[0–3s Close-mic macro shot, zero talking: rapid rhythmic 4-finger clicking on frosted switches]\nText Overlay: \"POV: You have ADHD in a 45-minute Zoom standup and your coworkers think you're taking notes...\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-014",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-014"
+  },
+  "translations": {
+    "es": {
+      "title": "Llavero Fidget de Teclas Mecánicas Clicky",
+      "shortSummary": "Fidget de bolsillo de 4 interruptores mecánicos diseñado para ganchos ASMR de micrófono cercano y packs sorpresa de 3 unidades.",
+      "highlights": ["Gancho ASMR Click", "Pack Sorpresa 3 uds.", "Ultraligero 18g"],
+      "intelligence": {
+        "chinaSignal": "Más de 1.2M de likes acumulados en clips de escritorios y estudio en Douyin en los últimos 14 días. Las tiendas occidentales aún solo venden cubos opacos genéricos de 1 tecla, dejando las barras translúcidas esmeriladas de 4 teclas prácticamente sin explotar.",
+        "bundleHack": "Vender una pieza a $9.99 destruye el ROI de anuncios y limita los ingresos orgánicos. Empácalo como 'Set Misterioso de 3 Interruptores de Escritorio' (Azul Clicky + Marrón Táctil + Lineal Silencioso + teclas translúcidas extra). El costo puesto combinado ronda los $7.50 para 54g totales, vendiéndose a $24.99 con $17.49 de margen bruto.",
+        "riskCheck": "Carcasa 100% ABS y eje mecánico genérico sin marca. Cero batería, cero líquido, cero imán y rotura en tránsito casi nula. Evita teclas con personajes con licencia o logos; usa únicamente moldes translúcidos ahumados, cristalinos o pastel minimalistas.",
+        "viralHookScript": "[0–3s Plano macro con micrófono pegado, sin hablar: clic rítmico rápido con 4 dedos sobre interruptores esmerilados]\nText Overlay: \"POV: Tienes TDAH en una reunión de Zoom de 45 minutos y tus compañeros creen que estás tomando apuntes...\""
+      }
+    },
+    "zh": {
+      "title": "机械键盘轴体解压按键挂件",
+      "shortSummary": "口袋级 4 键机械轴体解压玩具，专为近麦 ASMR 声控爆款视频与 3 件桌面盲盒组合装打造。",
+      "highlights": ["ASMR 脆响钩子", "3 件盲盒组合装", "18g 极致轻小"],
+      "intelligence": {
+        "chinaSignal": "过去 14 天在抖音桌面搭子与学习打卡类短视频中累计点赞突破 120 万。欧美新奇特店铺目前大多还在卖老款单键不透明方块，磨砂半透明 4 键多手感轴体条在海外几乎空白。",
+        "bundleHack": "单件卖 $9.99 会直接被广告费吃光利润，自然流转化也拉不起客单。建议包装成「3 件装桌面手感盲盒套装」（清脆青轴 + 段落茶轴 + 静音线性轴 + 替换半透键帽）。3 件合包仅重 54g，合计到手约 $7.50，轻松定价 $24.99，单单毛利达 $17.49。",
+        "riskCheck": "纯 ABS 外壳搭配无品牌机械轴体。零电池、零液体、零磁铁，运输破损率几乎为零。切勿使用任何动漫 IP 或品牌 Logo 键帽，坚持烟熏磨砂、全透明或极简马卡龙纯色模具即可。",
+        "viralHookScript": "[0–3s 近距离微距收音，全程不说话：四指有节奏快速连续敲击磨砂机械轴体]\nText Overlay: \"POV: You have ADHD in a 45-minute Zoom standup and your coworkers think you're taking notes...\""
+      }
+    }
+  }
+}

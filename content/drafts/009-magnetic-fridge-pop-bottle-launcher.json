@@ -1,0 +1,46 @@
+{
+    "id":  "009",
+    "slug":  "magnetic-fridge-pop-bottle-launcher",
+    "title":  "Pocket Spring Cap-Launcher Bottle Opener",
+    "shortSummary":  "Minimalist matte pocket opener that pops soda/bottle caps and launches them up to 5 meters鈥攂uilt for viral party prank clips.",
+    "category":  "Gift \u0026 Prank",
+    "saturation":  "Rising",
+    "imageUrl":  "/images/drops/009-magnetic-fridge-pop-bottle-launcher.jpg",
+    "gallery":  [
+
+                ],
+    "publishedAt":  "2026-11-23T14:00:00Z",
+    "highlights":  [
+                       "High Tag/Share Velocity",
+                       "Party 3-Pack",
+                       "Fridge Magnet Back"
+                   ],
+    "specs":  {
+                  "weightGrams":  45,
+                  "bundlePackSize":  3,
+                  "bundleWeightGrams":  135,
+                  "hasBattery":  false,
+                  "hasLiquid":  false,
+                  "hasMagnet":  true,
+                  "estProductCostUsd":  1.35,
+                  "estShippingUsd":  3.25,
+                  "estLandedCostUsd":  4.6,
+                  "estBundleLandedCostUsd":  7.3,
+                  "recommendedBundlePriceUsd":  23.99,
+                  "estGrossMarginUsd":  16.69
+              },
+    "intelligence":  {
+                         "chinaSignal":  "New sleek matte-finish minimalist molds (replacing the clunky neon plastic shapes from years ago) have sparked a fresh wave of BBQ, tailgate, and dorm prank clips on Douyin. Early Western TikTok organic accounts are already pulling viral comments (\u0027Send this to your brother\u0027).",
+                         "bundleHack":  "Great impulse gift for game nights and stocking stuffers. Position as a \u0027Party Squad 3-Pack\u0027 (Matte Black + Slate + Forest Green, 135g total) so buyers keep one on the fridge and gift two. $7.30 landed vs. $23.99 bundle price delivers $16.69 gross margin.",
+                         "riskCheck":  "ABS shell + steel spring + small rear fridge magnet. Route via magnetic small-packet shipping line. Add a clean safety line in product copy (\u0027Aim at trash bins or targets, never at faces or pets\u0027) to keep TikTok Shop and Meta Ad reviewers happy.",
+                         "viralHookScript":  "[0鈥?s Crisp bottle-cap POP sound, quick pan across kitchen as cap arcs cleanly into a trash bin across the room]\nText Overlay: \"Men will literally see this and immediately buy 3 for the next BBQ.\""
+                     },
+    "affiliateSlugs":  {
+                           "cj":  "cj-009",
+                           "zendrop":  "zendrop",
+                           "autods":  "autods",
+                           "minea":  "minea",
+                           "aliexpress":  "ae-009"
+                       },
+    "photoSource":  "real_photo"
+}

@@ -1,0 +1,38 @@
+{
+  "cj-home": {
+    "url": "https://www.cjdropshipping.com/?token=1c10d864-59b5-4f80-bbc1-80f036520989",
+    "partner": "CJdropshipping",
+    "label": "CJdropshipping Personal Affiliate Homepage",
+    "matchType": "sourcing_portal"
+  },
+  "cj-register": {
+    "url": "https://www.cjdropshipping.com/register.html?token=1c10d864-59b5-4f80-bbc1-80f036520989",
+    "partner": "CJdropshipping",
+    "label": "CJdropshipping Personal Affiliate Registration",
+    "matchType": "sourcing_portal"
+  },
+  "cj-services": {
+    "url": "https://www.cjdropshipping.com/ouroffers?token=1c10d864-59b5-4f80-bbc1-80f036520989",
+    "partner": "CJdropshipping",
+    "label": "CJdropshipping Personal Affiliate Services",
+    "matchType": "sourcing_portal"
+  },
+  "cj-shopify": {
+    "url": "https://www.cjdropshipping.com/tempPage.html?token=1c10d864-59b5-4f80-bbc1-80f036520989",
+    "partner": "CJdropshipping",
+    "label": "CJdropshipping Personal Shopify App Link",
+    "matchType": "sourcing_portal"
+  },
+  "autods": {
+    "url": "https://platform.autods.com/register?ref=NjI3MDMzOA==",
+    "partner": "AutoDS",
+    "label": "AutoDS Store Automation (Personal Affiliate)",
+    "matchType": "sourcing_portal"
+  },
+  "zendrop": {
+    "url": "https://zendrop.sjv.io/GbLbDV",
+    "partner": "Zendrop",
+    "label": "Zendrop Fast US Fulfillment (Personal Affiliate)",
+    "matchType": "sourcing_portal"
+  }
+}

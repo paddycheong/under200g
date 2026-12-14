@@ -1,0 +1,58 @@
+name: Weekly Under200g Sourcing Radar
+
+on:
+  schedule:
+    # Runs every Monday and Thursday at 02:00 UTC (10:00 Beijing Time)
+    - cron: "0 2 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max number of new candidate drafts to generate (1-5)"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  auto-source-drafts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run CJdropshipping + Gemini SOP Auto-Sourcer
+        env:
+          CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          LIMIT="${{ github.event.inputs.limit || '3' }}"
+          npm run source:auto -- --limit "$LIMIT"
+
+      - name: Validate live drops integrity
+        run: npm run validate:drops
+
+      - name: Open Pull Request for Human Review (Drafts Only)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore(radar): add weekly auto-sourced under-200g drafts"
+          branch: "radar/weekly-drafts"
+          delete-branch: true
+          title: "Weekly Sourcing Radar: New <200g Drafts Ready for Review"
+          body: |
+            Automated candidate drafts fetched from CJdropshipping API (`<200g`, zero battery, zero liquid) and audited by Gemini 4 Hydrogen against `SOURCING_SOP.md`.
+
+            **Nothing has been published live yet.**
+            1. Review the real product photos and margins in `content/drafts/`.
+            2. Merge this PR, run `npm.cmd run dev`, and approve/schedule the winners in `/admin`.

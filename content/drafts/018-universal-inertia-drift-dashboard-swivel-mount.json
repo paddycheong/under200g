@@ -1,0 +1,46 @@
+{
+  "id": "018",
+  "slug": "universal-inertia-drift-dashboard-swivel-mount",
+  "title": "Universal Bearing Inertia Drift Dashboard Mount",
+  "shortSummary": "Zero-battery precision swivel mount that turns any 1:64 mini diecast car into a corner-drifting dashboard display with zero IP risk.",
+  "category": "Car & Home",
+  "saturation": "Early",
+  "imageUrl": "/images/drops/018-universal-inertia-drift-dashboard-swivel-mount.jpg",
+  "photoSource": "real_photo",
+  "sopScore": 83,
+  "sourcingChannel": "Weekly Radar Scout (2026-12-07)",
+  "gallery": [],
+  "publishedAt": "2026-12-18T14:00:00Z",
+  "highlights": [
+    "28g Zero-IP Angle",
+    "Zero Battery Physics",
+    "3-Mount Collector Pack"
+  ],
+  "specs": {
+    "weightGrams": 28,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 84,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.45,
+    "estShippingUsd": 2.85,
+    "estLandedCostUsd": 4.3,
+    "estBundleLandedCostUsd": 7.2,
+    "recommendedBundlePriceUsd": 24.99,
+    "estGrossMarginUsd": 17.79
+  },
+  "intelligence": {
+    "chinaSignal": "Dashboard drift car clips rack up millions of views across Douyin and TikTok, yet most sellers pitch trademarked AE86 or supercar replicas that risk IP takedowns. Selling the standalone universal bearing swivel base lets enthusiasts mount their own 1:64 collectible cars legally.",
+    "bundleHack": "Car enthusiasts never own just one mini diecast model. Pitch a '3-Pack Dash & Desk Drift Mount Kit' (3 low-friction swivel mounts + 6 heat-resistant nano pads, 84g total, $7.20 landed) retailing at $24.99 for $17.79 gross margin.",
+    "riskCheck": "Unbranded ABS/alloy housing with sealed micro-bearing—zero battery, zero liquid, zero magnet, zero automaker logo risk. Confirm high-temp acrylic adhesive pads so mounts stay firm under summer windshield heat.",
+    "viralHookScript": "[0–3s Cabin POV: driver takes a crisp corner turn while a 1:64 diecast car on the tiny bearing mount swings smoothly into a synchronized drift on the dash]\nText Overlay: \"Zero batteries. Turn any $2 Hot Wheels into a working dashboard drift car.\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-home",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "aliexpress-home"
+  }
+}

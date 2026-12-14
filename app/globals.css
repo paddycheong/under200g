@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f3ec;
+  --surface: #fffdf9;
+  --surface-tint: #efeae0;
+  --surface-dark: #15181c;
+  --ink: #121417;
+  --ink-secondary: #3f444e;
+  --ink-muted: #595e68;
+  --hairline: #d9d2c4;
+  --hairline-strong: #bdb4a2;
+  --signal: #c93b14;
+  --signal-hover: #a92f0e;
+  --signal-text: #b2320f;
+  --signal-tint: #fcedea;
+  --jade: #0b665e;
+  --jade-tint: #e4f2f0;
+  --amber: #92400e;
+  --amber-tint: #fef3c7;
+}
+
+@theme inline {
+  --font-display: var(--font-space-grotesk), "PingFang SC", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-ibm-plex-sans), "PingFang SC", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-tint: var(--surface-tint);
+  --color-surface-dark: var(--surface-dark);
+  --color-ink: var(--ink);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-hairline: var(--hairline);
+  --color-hairline-strong: var(--hairline-strong);
+  --color-signal: var(--signal);
+  --color-signal-hover: var(--signal-hover);
+  --color-signal-text: var(--signal-text);
+  --color-signal-tint: var(--signal-tint);
+  --color-jade: var(--jade);
+  --color-jade-tint: var(--jade-tint);
+  --color-amber-ink: var(--amber);
+  --color-amber-tint: var(--amber-tint);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  caret-color: var(--signal);
+}
+
+::selection {
+  background-color: var(--signal-tint);
+  color: var(--ink);
+}
+
+/* Consistent accessible focus ring across all interactive browser surfaces */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+
+/* Themed subtle scrollbars */
+* {
+  scrollbar-color: var(--hairline-strong) transparent;
+  scrollbar-width: thin;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
