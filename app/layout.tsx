@@ -98,6 +98,14 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        <meta
+          name="impact-site-verification"
+          {...({
+            value: "97b19e4a-fa3b-48b5-a5bb-00e049545dc4",
+          } as Record<string, string>)}
+        />
+      </head>
       <body className="relative flex min-h-screen flex-col bg-paper font-sans antialiased text-ink">
         {gaId ? (
           <>
