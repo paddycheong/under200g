@@ -1,0 +1,66 @@
+{
+  "id": "018",
+  "slug": "universal-inertia-drift-dashboard-swivel-mount",
+  "title": "Universal Bearing Inertia Drift Dashboard Mount",
+  "shortSummary": "Zero-battery precision swivel mount that turns any 1:64 mini diecast car into a corner-drifting dashboard display with zero IP risk.",
+  "category": "Car & Home",
+  "saturation": "Early",
+  "imageUrl": "/images/drops/018-universal-inertia-drift-dashboard-swivel-mount.webp",
+  "photoSource": "real_photo",
+  "sopScore": 83,
+  "sourcingChannel": "Weekly Radar Scout (2026-12-18)",
+  "gallery": [],
+  "publishedAt": "2026-12-18T13:00:00Z",
+  "highlights": ["28g Zero-IP Angle", "Zero Battery Physics", "3-Mount Collector Pack"],
+  "specs": {
+    "weightGrams": 28,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 84,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.45,
+    "estShippingUsd": 2.85,
+    "estLandedCostUsd": 4.3,
+    "estBundleLandedCostUsd": 7.2,
+    "recommendedBundlePriceUsd": 24.99,
+    "estGrossMarginUsd": 17.79
+  },
+  "intelligence": {
+    "chinaSignal": "Dashboard drift car clips rack up millions of views across Douyin and TikTok, yet most sellers pitch trademarked AE86 or supercar replicas that risk IP takedowns. Selling the standalone universal bearing swivel base lets enthusiasts mount their own 1:64 collectible cars legally.",
+    "bundleHack": "Car enthusiasts never own just one mini diecast model. Pitch a '3-Pack Dash & Desk Drift Mount Kit' (3 low-friction swivel mounts + 6 heat-resistant nano pads, 84g total, $7.20 landed) retailing at $24.99 for $17.79 gross margin.",
+    "riskCheck": "Unbranded ABS/alloy housing with sealed micro-bearing—zero battery, zero liquid, zero magnet, zero automaker logo risk. Confirm high-temp acrylic adhesive pads so mounts stay firm under summer windshield heat.",
+    "viralHookScript": "[0–3s Cabin POV: driver takes a crisp corner turn while a 1:64 diecast car on the tiny bearing mount swings smoothly into a synchronized drift on the dash]\nText Overlay: \"Zero batteries. Turn any $2 Hot Wheels into a working dashboard drift car.\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-018",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-018"
+  },
+  "translations": {
+    "es": {
+      "title": "Base Giratoria Universal con Rodamiento para Drift en Tablero",
+      "shortSummary": "Soporte de precisión sin baterías que convierte cualquier auto a escala 1:64 en un modelo que derrapa en cada curva del tablero sin riesgo de marca.",
+      "highlights": ["28g Sin Riesgo IP", "Física Sin Batería", "Pack 3 Bases"],
+      "intelligence": {
+        "chinaSignal": "Los videos de autos derrapando en el tablero acumulan millones de vistas en Douyin y TikTok, pero la mayoría vende réplicas con marcas registradas que arriesgan cierres por IP. Vender la base universal con rodamiento permite a cada fan montar sus propios autos 1:64 legalmente.",
+        "bundleHack": "Ningún entusiasta tiene un solo auto en miniatura. Véndelo como 'Kit de 3 Bases Drift para Tablero y Escritorio' (3 soportes + 6 almohadillas resistentes al calor, 84g totales, ~$7.20 puesto) a $24.99 para $17.79 de margen bruto.",
+        "riskCheck": "Carcasa ABS/aleación sin marca con micro-rodamiento sellado: cero batería, cero líquido, cero imán y cero logos automotrices. Confirma almohadillas acrílicas de alta temperatura para el sol del parabrisas.",
+        "viralHookScript": "[0–3s POV desde la cabina: el auto toma una curva limpia y el coche 1:64 sobre la base giratoria derrapa en sincronía sobre el tablero]\nText Overlay: \"Zero batteries. Turn any $2 Hot Wheels into a working dashboard drift car.\""
+      }
+    },
+    "zh": {
+      "title": "通用精密轴承惯性漂移中控车模底座",
+      "shortSummary": "零电池纯惯性旋转底座，把任意 1:64 迷你合金小车变成随过弯同步甩尾漂移的中控摆件，巧妙绕开汽车品牌 IP 侵权风险。",
+      "highlights": ["28g 零侵权切入点", "纯物理惯性驱动", "玩家 3 件底座包"],
+      "intelligence": {
+        "chinaSignal": "中控台漂移小车视频在抖音和 TikTok 动辄百万播放，但直接卖带车标的 AE86 或超跑模型极易遭版权投诉封店。单卖通用精密轴承底座让车迷自己放 1:64 小车，合法合规又复购高。",
+        "bundleHack": "车模玩家从不只买一辆小车。打包成「中控 + 桌面 3 底座玩家套装」（3 枚低阻力轴承底座 + 6 片耐高温纳米胶贴，总重仅 84g），合包到手约 $7.20，卖 $24.99 毛利达 $17.79。",
+        "riskCheck": "无品牌 ABS/合金底座配密封微型轴承，零电池、零液体、零磁铁、无车企商标风险。采购时确认配耐高温亚克力背胶，防止夏季前挡暴晒脱胶。",
+        "viralHookScript": "[0–3s 驾驶舱主视角：车辆干脆利落过弯，中控台迷你轴承底座上的 1:64 小车瞬间同步丝滑甩尾漂移]\nText Overlay: \"Zero batteries. Turn any $2 Hot Wheels into a working dashboard drift car.\""
+      }
+    }
+  }
+}

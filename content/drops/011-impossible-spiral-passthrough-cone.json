@@ -1,0 +1,64 @@
+{
+  "id": "011",
+  "slug": "impossible-spiral-passthrough-cone",
+  "title": "3D Optical Illusion Spiral Passthrough Cone",
+  "shortSummary": "Brain-melting dual-helix passthrough sculpture that looks physically impossible on camera and thrives in 3-color desk bundles.",
+  "category": "Gift & Prank",
+  "saturation": "Early",
+  "imageUrl": "/images/drops/011-impossible-spiral-passthrough-cone.webp",
+  "photoSource": "real_photo",
+  "gallery": [],
+  "publishedAt": "2026-12-18T11:00:00Z",
+  "highlights": ["Muted 3s Visual Loop", "Zero Electronics", "Collector 3-Pack"],
+  "specs": {
+    "weightGrams": 38,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 114,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.5,
+    "estShippingUsd": 2.9,
+    "estLandedCostUsd": 4.4,
+    "estBundleLandedCostUsd": 7.4,
+    "recommendedBundlePriceUsd": 26.99,
+    "estGrossMarginUsd": 19.59
+  },
+  "intelligence": {
+    "chinaSignal": "Next-generation silk dual-color injection-molded and smooth matte versions are surging on Douyin gift channels—fixing the rough layer lines of early hobby 3D prints while cutting factory cost by 60%.",
+    "bundleHack": "Single-cone checkout stalls at $11.99. Sell as the 'Impossible Geometry 3-Piece Collector Set' (Cone + Cylinder + Pyramid in matching metallic/silk dual tones, 114g total). Bundle landed cost averages $7.40 vs. $26.99 retail for $19.59 gross margin.",
+    "riskCheck": "Solid lightweight PLA/ABS polymer. Zero battery, zero magnet, zero liquid. Verify supplier mold tolerances (ask for a 5-second glide video before scaling) so inner helix pieces slide smoothly without jamming on arrival.",
+    "viralHookScript": "[0–3s Tight overhead shot on clean desk: hand silently drops inner spiral cleanly right through solid outer cone in an infinite loop]\nText Overlay: \"My brain refused to process how this passes straight through for 10 full seconds.\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-011",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-011"
+  },
+  "translations": {
+    "es": {
+      "title": "Cono Espiral 3D de Ilusión Óptica Pasante",
+      "shortSummary": "Escultura de doble hélice que parece físicamente imposible en cámara y brilla en packs coleccionables de 3 figuras para escritorio.",
+      "highlights": ["Loop Visual 3s", "Cero Electrónica", "Set Coleccionista 3 uds."],
+      "intelligence": {
+        "chinaSignal": "Las versiones bicolor sedosas de nueva generación están explotando en canales de regalos en Douyin, corrigiendo las líneas rugosas de las primeras impresiones 3D y bajando el costo de fábrica un 60%.",
+        "bundleHack": "Vender una pieza se estanca en $11.99. Ofrécelo como 'Set Coleccionista Geometría Imposible de 3 Piezas' (Cono + Cilindro + Pirámide, 114g totales). El costo puesto combinado ronda $7.40 frente a $26.99 de venta ($19.59 de margen bruto).",
+        "riskCheck": "Polímero PLA/ABS sólido y ligero: cero batería, cero imán y cero líquido. Pide un video de 5 segundos al proveedor comprobando que las piezas deslicen suavemente sin trabarse.",
+        "viralHookScript": "[0–3s Plano cenital limpio sobre escritorio: una mano deja caer en silencio la espiral interior atravesando el cono exterior en bucle infinito]\nText Overlay: \"My brain refused to process how this passes straight through for 10 full seconds.\""
+      }
+    },
+    "zh": {
+      "title": "3D 视觉错觉螺旋穿透椎体摆件",
+      "shortSummary": "镜头前仿佛违背物理常识的双螺旋穿透解压摆件，静音也能拉满完播率，天然适合 3 件桌面收藏套装。",
+      "highlights": ["静音 3 秒视觉循环", "零电子元件", "收藏 3 件套"],
+      "intelligence": {
+        "chinaSignal": "新一代丝绸双色注塑及高精平滑版本正在抖音礼赠频道热卖，解决了早期粗糙 3D 打印层纹问题，同时把工厂拿货成本压低了 60%。",
+        "bundleHack": "单卖一个卡在 $11.99 很难盈利。打包成「不可能几何 3 件收藏套装」（圆锥 + 圆柱 + 金字塔同色系组合，总重 114g），合包到手约 $7.40，定价 $26.99 单单毛利达 $19.59。",
+        "riskCheck": "实心轻质 PLA/ABS 材质，零电池、零磁铁、零液体。放量前让供应商发一条 5 秒滑落测试视频，确保内外螺旋公差顺滑不卡顿。",
+        "viralHookScript": "[0–3s 干净桌面俯拍特写：手部静音将内螺旋垂直滑入穿透外锥体，形成无限视觉循环]\nText Overlay: \"My brain refused to process how this passes straight through for 10 full seconds.\""
+      }
+    }
+  }
+}
