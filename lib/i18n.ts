@@ -482,7 +482,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       zeroLiquid: "Zero Liquid",
       bundleRetail: "$24.99+ Bundle Retail",
       viralHook: "3s Viral Hook",
-      inspectDrop: "Inspect Drop",
+      inspectDrop: "Inspect Latest Drop",
       sourcingStackCta: "Sourcing Stack",
       envelopeHeader: "AIR-PACKET ENVELOPE · 0–200G",
       latestOf: "LATEST 3 OF",
@@ -631,8 +631,8 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       platformTools: "Platform Tools",
       toolkitIntro:
         "Platform links open each partner's main portal so you can verify ads, automate listings, or compare US shipping.",
-      mineaTitle: "Verify Western Ads on Minea",
-      mineaSub: "Platform portal · Ad spy check",
+      mineaTitle: "Verify Western Ads on Dropship.io",
+      mineaSub: "Platform portal · Store sales & ad spy check",
       autodsTitle: "Automate Sync with AutoDS",
       autodsSub: "Platform portal · Price & stock automation",
       zendropTitle: "Compare US Fulfillment on Zendrop",
@@ -677,7 +677,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       ftcDisclosure: "FTC Disclosure",
       starterHeading: "Starting from scratch? Only open 2 accounts this week.",
       starterBody:
-        "Pair CJdropshipping (free to join) with Shopify ($1/month starter) to test your first 3 organic bundles. Add Minea and AutoDS once a hook gains views.",
+        "Pair CJdropshipping (free to join) with Shopify ($1/month starter) to test your first 3 organic bundles. Add Dropship.io and AutoDS once a hook gains views.",
       openCjFree: "Open CJ Free",
       shopifyMo: "Shopify $1/mo",
       optionalPrefix: "Optional ·",
@@ -746,13 +746,13 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
           ],
         },
         minea: {
-          pricingNote: "Free tier available · Pro plans",
+          pricingNote: "Free 7-day trial · Pro plans",
           bestFor:
-            "Double-checking whether Western dropshippers have started scaling paid ads on a China-trending item.",
-          ctaLabel: "Verify Competition on Minea",
+            "Double-checking whether Western Shopify stores have started scaling paid ads and daily revenue on a China-trending item.",
+          ctaLabel: "Verify Competition on Dropship.io",
           recommendedBadge: "Validation",
           highlights: [
-            "Track TikTok, Meta, and Pinterest ads in real time",
+            "Track live Western Shopify store revenue and active ad volume",
             "Verify if a product is truly Untapped before ordering samples",
             "Inspect competitor bundle pricing and landing page hooks",
           ],
@@ -814,7 +814,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       ],
       freeHeading: "How Under200g Stays 100% Free",
       freeBodyPrefix:
-        "We do not sell inventory, operate warehouses, or pitch $997 dropshipping courses. Under200g is an independent B2B research publication supported by affiliate partnerships with fulfillment agents and ecommerce software platforms (CJdropshipping, Zendrop, AutoDS, Minea, Shopify, and AliExpress). Read our full",
+        "We do not sell inventory, operate warehouses, or pitch $997 dropshipping courses. Under200g is an independent B2B research publication supported by affiliate partnerships with fulfillment agents and ecommerce software platforms (CJdropshipping, Zendrop, AutoDS, Dropship.io, Shopify, and AliExpress). Read our full",
       ftcDisclosure: "FTC Affiliate Disclosure",
       browseDrops: "Browse Fresh Drops",
       exploreStack: "Explore the Sourcing Stack",
@@ -829,7 +829,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
           title: "1. Material Connection Notice",
           paragraphs: [
             "In accordance with U.S. Federal Trade Commission (FTC) 16 CFR Part 255 Guidelines Concerning the Use of Endorsements and Testimonials in Advertising, please assume that outbound links on Under200g (particularly links routed through /go/*) are affiliate links.",
-            "Our affiliate partners include third-party fulfillment platforms, sourcing marketplaces, and ecommerce software providers such as CJdropshipping, Zendrop, AutoDS, Minea, Shopify, and AliExpress.",
+            "Our affiliate partners include third-party fulfillment platforms, sourcing marketplaces, and ecommerce software providers such as CJdropshipping, Zendrop, AutoDS, Dropship.io, Shopify, and AliExpress.",
           ],
         },
         {
@@ -972,7 +972,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       zeroLiquid: "Cero líquido",
       bundleRetail: "Packs desde $24.99",
       viralHook: "Gancho viral 3s",
-      inspectDrop: "Ver Drop",
+      inspectDrop: "Ver último Drop",
       sourcingStackCta: "Stack de Sourcing",
       envelopeHeader: "PAQUETE AÉREO · 0–200G",
       latestOf: "ÚLTIMOS 3 DE",
@@ -1121,8 +1121,8 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       platformTools: "Herramientas",
       toolkitIntro:
         "Los enlaces abren el portal principal de cada plataforma para verificar anuncios, automatizar o comparar envíos a EE.UU.",
-      mineaTitle: "Verificar Anuncios en Minea",
-      mineaSub: "Portal oficial · Radar de anuncios",
+      mineaTitle: "Verificar Competencia en Dropship.io",
+      mineaSub: "Portal oficial · Ventas de tiendas y anuncios",
       autodsTitle: "Automatizar con AutoDS",
       autodsSub: "Portal oficial · Precio y stock automático",
       zendropTitle: "Comparar Envíos EE.UU. en Zendrop",
@@ -1168,7 +1168,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       starterHeading:
         "¿Empiezas desde cero? Abre solo 2 cuentas esta semana.",
       starterBody:
-        "Combina CJdropshipping (registro gratis) con Shopify ($1/mes inicial) para probar tus primeros 3 packs orgánicos. Suma Minea y AutoDS cuando un video despegue.",
+        "Combina CJdropshipping (registro gratis) con Shopify ($1/mes inicial) para probar tus primeros 3 packs orgánicos. Suma Dropship.io y AutoDS cuando un video despegue.",
       openCjFree: "Abrir CJ Gratis",
       shopifyMo: "Shopify $1/mes",
       optionalPrefix: "Opcional ·",
@@ -1238,13 +1238,13 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
           ],
         },
         minea: {
-          pricingNote: "Nivel gratis disponible · Planes Pro",
+          pricingNote: "Prueba gratis 7 días · Planes Pro",
           bestFor:
-            "Confirmar si otros dropshippers ya escalan anuncios pagos en un producto tendencia de China.",
-          ctaLabel: "Validar Competencia en Minea",
+            "Confirmar si tiendas Shopify occidentales ya escalan ventas y anuncios pagos en un producto tendencia de China.",
+          ctaLabel: "Validar Competencia en Dropship.io",
           recommendedBadge: "Validación",
           highlights: [
-            "Rastrea anuncios de TikTok, Meta y Pinterest en tiempo real",
+            "Rastrea ingresos estimados de tiendas Shopify y anuncios activos",
             "Confirma si el producto sigue sin explotar antes de pedir muestras",
             "Analiza precios de packs y ganchos de la competencia",
           ],
@@ -1306,7 +1306,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       ],
       freeHeading: "Cómo Under200g se mantiene 100% gratis",
       freeBodyPrefix:
-        "No vendemos inventario, no operamos almacenes ni vendemos cursos de $997. Under200g es una publicación B2B independiente financiada mediante enlaces de afiliado con socios logísticos y de software (CJdropshipping, Zendrop, AutoDS, Minea, Shopify y AliExpress). Lee nuestra",
+        "No vendemos inventario, no operamos almacenes ni vendemos cursos de $997. Under200g es una publicación B2B independiente financiada mediante enlaces de afiliado con socios logísticos y de software (CJdropshipping, Zendrop, AutoDS, Dropship.io, Shopify y AliExpress). Lee nuestra",
       ftcDisclosure: "Divulgación de Afiliados FTC",
       browseDrops: "Explorar Drops Activos",
       exploreStack: "Ver Stack de Sourcing",
@@ -1321,7 +1321,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
           title: "1. Aviso de Relación Material",
           paragraphs: [
             "Conforme a las directrices 16 CFR Parte 255 de la FTC de EE.UU., asume que los enlaces salientes en Under200g (en especial las rutas /go/*) son enlaces de afiliado.",
-            "Nuestros socios incluyen plataformas de cumplimiento, mercados de abastecimiento y software ecommerce como CJdropshipping, Zendrop, AutoDS, Minea, Shopify y AliExpress.",
+            "Nuestros socios incluyen plataformas de cumplimiento, mercados de abastecimiento y software ecommerce como CJdropshipping, Zendrop, AutoDS, Dropship.io, Shopify y AliExpress.",
           ],
         },
         {
@@ -1463,7 +1463,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       zeroLiquid: "零液体",
       bundleRetail: "$24.99+ 组合定价",
       viralHook: "3秒爆款脚本",
-      inspectDrop: "查看选品",
+      inspectDrop: "查看最新选品",
       sourcingStackCta: "查看工具栈",
       envelopeHeader: "航空小包克重标尺 · 0–200G",
       latestOf: "最新 3 款 / 共",
@@ -1601,8 +1601,8 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       platformTools: "个平台工具",
       toolkitIntro:
         "以下链接将打开各合作平台官网，方便你排查竞品广告、自动化同步库存或对比美国本土发货。",
-      mineaTitle: "在 Minea 复核欧美竞品广告",
-      mineaSub: "官方入口 · 广告饱和度查询",
+      mineaTitle: "在 Dropship.io 复核欧美竞品与销量",
+      mineaSub: "官方入口 · 竞品店铺销量与广告查询",
       autodsTitle: "用 AutoDS 自动同步库存与订单",
       autodsSub: "官方入口 · 价格与库存自动监控",
       zendropTitle: "在 Zendrop 对比美国本土履约",
@@ -1645,7 +1645,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       ftcDisclosure: "FTC 披露",
       starterHeading: "零基础刚起步？本周只需先开 2 个账号。",
       starterBody:
-        "先用 CJdropshipping（免费注册）搭配 Shopify（$1/月新手套餐）测试前 3 个自然流组合装；视频起量后再按需加入 Minea 和 AutoDS。",
+        "先用 CJdropshipping（免费注册）搭配 Shopify（$1/月新手套餐）测试前 3 个自然流组合装；视频起量后再按需加入 Dropship.io 和 AutoDS。",
       openCjFree: "免费注册 CJ",
       shopifyMo: "Shopify $1/月",
       optionalPrefix: "可选 ·",
@@ -1708,14 +1708,14 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
           ],
         },
         minea: {
-          pricingNote: "含免费额度 · Pro 套餐",
-          bestFor: "复核中国爆款是否已被欧美同行大规模投流放量。",
-          ctaLabel: "在 Minea 核验竞品广告",
+          pricingNote: "7 天免费试用 · Pro 套餐",
+          bestFor: "复核中国爆款是否已被欧美独立站大规模起量或投流竞争。",
+          ctaLabel: "在 Dropship.io 核验竞品与销量",
           recommendedBadge: "饱和度校验",
           highlights: [
-            "实时追踪 TikTok、Meta 与 Pinterest 广告素材",
+            "实时追踪欧美 Shopify 独立站预估日销与活跃广告",
             "打样前确认商品是否仍处蓝海未饱和窗口",
-            "参考同行组合装定价与落地页卖点钩子",
+            "参考同行组合装定价与高转化落地页结构",
           ],
         },
         shopify: {
@@ -1772,7 +1772,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
       ],
       freeHeading: "Under200g 如何保持 100% 免费",
       freeBodyPrefix:
-        "我们不囤货、不运营仓库，也绝不售卖 $997 培训课。Under200g 是一家独立 B2B 选品研究站，依靠与履约平台及电商软件（CJdropshipping、Zendrop、AutoDS、Minea、Shopify、AliExpress）的推广联盟合作维持免费运营。查看完整",
+        "我们不囤货、不运营仓库，也绝不售卖 $997 培训课。Under200g 是一家独立 B2B 选品研究站，依靠与履约平台及电商软件（CJdropshipping、Zendrop、AutoDS、Dropship.io、Shopify、AliExpress）的推广联盟合作维持免费运营。查看完整",
       ftcDisclosure: "FTC 推广联盟披露",
       browseDrops: "浏览最新选品",
       exploreStack: "查看选品工具栈",
@@ -1787,7 +1787,7 @@ export const DICTIONARY: Record<Locale, SiteDictionary> = {
           title: "1. 商业关联声明",
           paragraphs: [
             "依据美国联邦贸易委员会 (FTC) 16 CFR Part 255 广告推荐披露准则，请默认本站外链（特别是通过 /go/* 跳转的链接）均可能为推广联盟链接。",
-            "我们的联盟合作伙伴涵盖第三方一件代发平台、货源市场与电商 SaaS 工具，包括 CJdropshipping、Zendrop、AutoDS、Minea、Shopify 及 AliExpress。",
+            "我们的联盟合作伙伴涵盖第三方一件代发平台、货源市场与电商 SaaS 工具，包括 CJdropshipping、Zendrop、AutoDS、Dropship.io、Shopify 及 AliExpress。",
           ],
         },
         {

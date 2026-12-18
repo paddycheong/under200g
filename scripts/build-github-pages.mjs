@@ -87,7 +87,8 @@ function resolveAllAffiliateTargets() {
     "cj-home": process.env.AFFILIATE_CJ_URL?.trim(),
     "aliexpress-home": process.env.AFFILIATE_ALIEXPRESS_URL?.trim(),
     shopify: process.env.AFFILIATE_SHOPIFY_URL?.trim(),
-    minea: process.env.AFFILIATE_MINEA_URL?.trim(),
+    dropship: process.env.AFFILIATE_DROPSHIP_URL?.trim(),
+    minea: process.env.AFFILIATE_DROPSHIP_URL?.trim() || process.env.AFFILIATE_MINEA_URL?.trim(),
     autods: process.env.AFFILIATE_AUTODS_URL?.trim(),
     zendrop: process.env.AFFILIATE_ZENDROP_URL?.trim(),
   };

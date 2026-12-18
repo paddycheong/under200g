@@ -143,8 +143,8 @@ export function AffiliateActionBox({
             </p>
 
             <AffiliateLink
-              slug={slugs.minea}
-              partner="Minea"
+              slug="dropship"
+              partner="Dropship.io"
               sourcePage={sourcePage}
               className="flex min-h-11 items-center justify-between gap-2 rounded-lg bg-paper/75 px-3.5 py-2.5 text-xs transition-colors hover:bg-surface-tint"
             >

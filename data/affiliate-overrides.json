@@ -94,5 +94,17 @@
     "partner": "AliExpress",
     "label": "AliExpress Similar Sample — Drop #018",
     "matchType": "similar_affiliate"
+  },
+  "dropship": {
+    "url": "https://app.dropship.io/sign-up?via=384530b2d6144cebbf0ac406a2ed16ec",
+    "partner": "Dropship.io",
+    "label": "Dropship.io Competitor & Ad Radar (Personal Affiliate)",
+    "matchType": "sourcing_portal"
+  },
+  "minea": {
+    "url": "https://app.dropship.io/sign-up?via=384530b2d6144cebbf0ac406a2ed16ec",
+    "partner": "Dropship.io",
+    "label": "Dropship.io Competitor & Ad Radar (Legacy Alias)",
+    "matchType": "sourcing_portal"
   }
 }

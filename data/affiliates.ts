@@ -6,6 +6,7 @@ export type AffiliatePartner =
   | "CJdropshipping"
   | "Zendrop"
   | "AutoDS"
+  | "Dropship.io"
   | "Minea"
   | "Shopify"
   | "AliExpress";
@@ -32,10 +33,10 @@ const OVERRIDES_PATH = path.join(
 export const GLOBAL_AFFILIATE_KEYS = [
   "cj-home",
   "aliexpress-home",
-  "shopify",
-  "minea",
+  "dropship",
   "autods",
   "zendrop",
+  "shopify",
 ] as const;
 
 export type GlobalAffiliateKey = (typeof GLOBAL_AFFILIATE_KEYS)[number];
@@ -43,10 +44,10 @@ export type GlobalAffiliateKey = (typeof GLOBAL_AFFILIATE_KEYS)[number];
 const GLOBAL_ENV_MAP: Record<GlobalAffiliateKey, string> = {
   "cj-home": "AFFILIATE_CJ_URL",
   "aliexpress-home": "AFFILIATE_ALIEXPRESS_URL",
-  shopify: "AFFILIATE_SHOPIFY_URL",
-  minea: "AFFILIATE_MINEA_URL",
+  dropship: "AFFILIATE_DROPSHIP_URL",
   autods: "AFFILIATE_AUTODS_URL",
   zendrop: "AFFILIATE_ZENDROP_URL",
+  shopify: "AFFILIATE_SHOPIFY_URL",
 };
 
 /**
@@ -87,10 +88,16 @@ export const AFFILIATE_LINKS: Record<string, AffiliateTarget> = {
     label: "AutoDS Store Automation",
     matchType: "sourcing_portal",
   },
+  dropship: {
+    url: "https://www.dropship.io/",
+    partner: "Dropship.io",
+    label: "Dropship.io Competitor & Ad Radar",
+    matchType: "sourcing_portal",
+  },
   minea: {
-    url: "https://www.minea.com/",
-    partner: "Minea",
-    label: "Minea Ad Spy Intelligence",
+    url: "https://www.dropship.io/",
+    partner: "Dropship.io",
+    label: "Dropship.io Competitor & Ad Radar",
     matchType: "sourcing_portal",
   },
   shopify: {

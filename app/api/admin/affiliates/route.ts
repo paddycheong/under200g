@@ -28,9 +28,9 @@ const GLOBAL_PARTNER_MAP: Record<
     partner: "Shopify",
     label: "Shopify 私人推广链接",
   },
-  minea: {
-    partner: "Minea",
-    label: "Minea 私人推广链接",
+  dropship: {
+    partner: "Dropship.io",
+    label: "Dropship.io 私人推广链接",
   },
   autods: {
     partner: "AutoDS",
