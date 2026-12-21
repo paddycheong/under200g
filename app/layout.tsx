@@ -35,6 +35,16 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim();
+const bingVerification = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
+
+const DEFAULT_OG_IMAGE = {
+  url: "/images/og-cover.jpg",
+  width: 1200,
+  height: 630,
+  alt: `${SITE_NAME} — ${SITE_TAGLINE}`,
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -42,17 +52,54 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
+  keywords: [
+    "under 200g dropshipping products",
+    "micro-novelty sourcing radar",
+    "battery-free dropshipping",
+    "lightweight China dropshipping",
+    "TikTok Shop winning products",
+    "high margin bundle dropshipping",
+    "CJdropshipping product research",
+    "AliExpress winning products",
+    "productos ganadores dropshipping",
+  ],
+  authors: [{ name: SITE_NAME, url: `${SITE_URL}/` }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  ...(gscVerification || bingVerification
+    ? {
+        verification: {
+          ...(gscVerification ? { google: gscVerification } : {}),
+          ...(bingVerification
+            ? { other: { "msvalidate.01": bingVerification } }
+            : {}),
+        },
+      }
+    : {}),
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
-    url: SITE_URL,
+    url: `${SITE_URL}/`,
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
+    images: ["/images/og-cover.jpg"],
   },
 };
 
@@ -61,7 +108,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const gaId = process.env.NEXT_PUBLIC_GA_ID;
+  const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim();
+  const cfAnalyticsToken = process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN?.trim();
   const drops = getAllDrops();
   const quickSearchItems = drops.map((drop) => ({
     id: drop.id,
@@ -123,6 +171,15 @@ export default function RootLayout({
               `}
             </Script>
           </>
+        ) : null}
+
+        {cfAnalyticsToken ? (
+          <Script
+            id="cloudflare-web-analytics"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: cfAnalyticsToken })}
+            strategy="afterInteractive"
+          />
         ) : null}
 
         <LanguageProvider>

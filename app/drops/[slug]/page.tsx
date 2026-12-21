@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { resolveAffiliateTarget } from "@/data/affiliates";
 import { formatUsd, getAllDrops, getDropBySlug } from "@/lib/drops";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { DropTeardownView } from "@/components/DropTeardownView";
 
 interface DropPageProps {
@@ -30,13 +30,31 @@ export async function generateMetadata({
     drop.shortSummary
   }`;
 
+  const canonicalPath = `/drops/${drop.slug}/`;
+  const canonicalUrl = `${SITE_URL}${canonicalPath}`;
+
   return {
     title,
     description,
+    alternates: {
+      canonical: canonicalPath,
+    },
+    keywords: [
+      drop.title,
+      drop.category,
+      ...drop.highlights,
+      `${drop.specs.weightGrams}g dropshipping product`,
+      "under 200g sourcing",
+      "micro-novelty teardown",
+    ],
     openGraph: {
       title: `${title} | ${SITE_NAME}`,
       description,
+      url: canonicalUrl,
       type: "article",
+      publishedTime: drop.publishedAt,
+      section: drop.category,
+      tags: [drop.category, ...drop.highlights],
       images: [{ url: drop.imageUrl, alt: drop.title }],
     },
     twitter: {
@@ -65,12 +83,82 @@ export default async function DropTeardownPage({ params }: DropPageProps) {
     ? resolveAffiliateTarget(drop.affiliateSlugs.aliexpress)
     : null;
 
+  const canonicalUrl = `${SITE_URL}/drops/${drop.slug}/`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: SITE_NAME,
+            item: `${SITE_URL}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: drop.category,
+            item: `${SITE_URL}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: `Drop #${drop.id}: ${drop.title}`,
+            item: canonicalUrl,
+          },
+        ],
+      },
+      {
+        "@type": "Article",
+        headline: `Drop #${drop.id}: ${drop.title}`,
+        description: `${drop.specs.weightGrams}g · Est. Landed ${formatUsd(
+          drop.specs.estLandedCostUsd
+        )} · Est. Bundle Margin ${formatUsd(drop.specs.estGrossMarginUsd)}. ${
+          drop.shortSummary
+        }`,
+        image: [`${SITE_URL}${drop.imageUrl}`],
+        datePublished: drop.publishedAt,
+        dateModified: drop.publishedAt,
+        articleSection: drop.category,
+        keywords: [drop.category, ...drop.highlights, "under 200g sourcing"].join(
+          ", "
+        ),
+        author: {
+          "@type": "Organization",
+          name: SITE_NAME,
+          url: `${SITE_URL}/`,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_NAME,
+          url: `${SITE_URL}/`,
+          logo: {
+            "@type": "ImageObject",
+            url: `${SITE_URL}/icon.svg`,
+          },
+        },
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": canonicalUrl,
+        },
+      },
+    ],
+  };
+
   return (
-    <DropTeardownView
-      drop={drop}
-      relatedDrops={relatedDrops}
-      cjMatchType={cjTarget?.matchType ?? "sourcing_portal"}
-      aeMatchType={aeTarget?.matchType ?? "search_fallback"}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <DropTeardownView
+        drop={drop}
+        relatedDrops={relatedDrops}
+        cjMatchType={cjTarget?.matchType ?? "sourcing_portal"}
+        aeMatchType={aeTarget?.matchType ?? "search_fallback"}
+      />
+    </>
   );
 }

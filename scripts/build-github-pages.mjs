@@ -27,21 +27,39 @@ function escapeHtml(value) {
     .replace(/'/g, "&#39;");
 }
 
-function buildRedirectHtml(targetUrl, title, description) {
+function buildRedirectHtml(targetUrl, title, description, socialMeta = null) {
   const safeUrl = escapeHtml(targetUrl);
   const safeJsonUrl = JSON.stringify(targetUrl);
   const safeTitle = escapeHtml(title);
   const safeDesc = escapeHtml(description);
+  const canonicalUrl = escapeHtml(socialMeta?.canonicalUrl || targetUrl);
+
+  const socialTags = socialMeta
+    ? `
+  <meta name="description" content="${escapeHtml(socialMeta.description)}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Under200g" />
+  <meta property="og:title" content="${safeTitle}" />
+  <meta property="og:description" content="${escapeHtml(socialMeta.description)}" />
+  <meta property="og:url" content="${canonicalUrl}" />
+  <meta property="og:image" content="${escapeHtml(socialMeta.imageUrl)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${safeTitle}" />
+  <meta name="twitter:description" content="${escapeHtml(socialMeta.description)}" />
+  <meta name="twitter:image" content="${escapeHtml(socialMeta.imageUrl)}" />`
+    : "";
+
+  const robotsContent = socialMeta ? "noindex, follow" : "noindex, nofollow";
 
   return `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>${safeTitle}</title>
+  <meta name="robots" content="${robotsContent}" />
+  <title>${safeTitle}</title>${socialTags}
   <meta http-equiv="refresh" content="0;url=${safeUrl}" />
-  <link rel="canonical" href="${safeUrl}" />
+  <link rel="canonical" href="${canonicalUrl}" />
   <style>
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f6f3ec; color: #121417; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
     .card { max-width: 440px; width: 100%; background: #fffdf9; border: 1px solid #d9d2c4; border-radius: 16px; padding: 24px; text-align: center; }
@@ -172,7 +190,19 @@ function generateStaticRedirectPages() {
         continue;
       }
 
+      const siteUrl = (
+        process.env.NEXT_PUBLIC_SITE_URL || "https://under200g.dpdns.org"
+      ).replace(/\/+$/, "");
       const targetPath = `/drops/${drop.slug}/`;
+      const socialMeta = {
+        canonicalUrl: `${siteUrl}${targetPath}`,
+        imageUrl: `${siteUrl}${drop.imageUrl}`,
+        description: `${drop.specs.weightGrams}g · Est. Landed $${Number(
+          drop.specs.estLandedCostUsd
+        ).toFixed(2)} · Est. Bundle Margin +$${Number(
+          drop.specs.estGrossMarginUsd
+        ).toFixed(2)}. ${drop.shortSummary}`,
+      };
       const aliases = new Set([
         drop.id,
         String(Number.parseInt(drop.id, 10)),
@@ -186,7 +216,8 @@ function generateStaticRedirectPages() {
           buildRedirectHtml(
             targetPath,
             `Drop #${drop.id}: ${drop.title} | Under200g`,
-            `Opening Drop #${drop.id}: ${drop.title}...`
+            `Opening Drop #${drop.id}: ${drop.title}...`,
+            socialMeta
           ),
           "utf-8"
         );
