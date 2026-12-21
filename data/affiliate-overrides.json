@@ -95,6 +95,24 @@
     "label": "AliExpress Similar Sample — Drop #018",
     "matchType": "similar_affiliate"
   },
+  "ae-009": {
+    "url": "https://s.click.aliexpress.com/e/_c3HNGc3b",
+    "partner": "AliExpress",
+    "label": "AliExpress Similar Sample — Drop #009",
+    "matchType": "similar_affiliate"
+  },
+  "ae-019": {
+    "url": "https://s.click.aliexpress.com/e/_c4qcUP4D",
+    "partner": "AliExpress",
+    "label": "AliExpress Similar Sample — Drop #019",
+    "matchType": "similar_affiliate"
+  },
+  "ae-020": {
+    "url": "https://s.click.aliexpress.com/e/_c3hMBk9R",
+    "partner": "AliExpress",
+    "label": "AliExpress Similar Sample — Drop #020",
+    "matchType": "similar_affiliate"
+  },
   "dropship": {
     "url": "https://app.dropship.io/sign-up?via=384530b2d6144cebbf0ac406a2ed16ec",
     "partner": "Dropship.io",

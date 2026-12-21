@@ -243,6 +243,32 @@ export const AFFILIATE_LINKS: Record<string, AffiliateTarget> = {
     label: "AliExpress — Drop #018",
     matchType: "search_fallback",
   },
+
+  "cj-019": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #019",
+    matchType: "sourcing_portal",
+  },
+  "ae-019": {
+    url: "https://www.aliexpress.com/w/wholesale-magnetic-fidget-slider-metal-edc.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #019",
+    matchType: "search_fallback",
+  },
+
+  "cj-020": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #020",
+    matchType: "sourcing_portal",
+  },
+  "ae-020": {
+    url: "https://www.aliexpress.com/w/wholesale-reusable-pet-hair-remover-scraper.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #020",
+    matchType: "search_fallback",
+  },
 };
 
 function getEnvGlobalUrl(key: GlobalAffiliateKey): string | null {

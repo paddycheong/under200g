@@ -1,0 +1,66 @@
+{
+  "id": "020",
+  "slug": "reusable-pet-hair-scraper-wand",
+  "title": "Dual-Edge Reusable Pet Hair Scraper Wand",
+  "shortSummary": "Zero-refill pocket wand combining micro-copper teeth and a soft silicone blade that lifts embedded cat and dog fur off couches and rugs in one clean swipe.",
+  "category": "Pet Quirks",
+  "saturation": "Early",
+  "imageUrl": "/images/drops/020-reusable-pet-hair-scraper-wand.jpg",
+  "photoSource": "nano_banana_ref",
+  "sopScore": 89,
+  "sourcingChannel": "Monday Radar Scout (2026-12-21)",
+  "gallery": [],
+  "publishedAt": "2026-12-21T07:00:00Z",
+  "highlights": ["1-Swipe Hair Ribbon", "Zero Sticky Refills", "Whole-Home 3-Pack"],
+  "specs": {
+    "weightGrams": 44,
+    "bundlePackSize": 3,
+    "bundleWeightGrams": 132,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": false,
+    "estProductCostUsd": 1.15,
+    "estShippingUsd": 2.8,
+    "estLandedCostUsd": 3.95,
+    "estBundleLandedCostUsd": 6.8,
+    "recommendedBundlePriceUsd": 24.99,
+    "estGrossMarginUsd": 18.19
+  },
+  "intelligence": {
+    "chinaSignal": "Matte minimalist dual-edge scrapers (pairing a gentle silicone side for delicate knits with fine copper micro-teeth for woven rugs/car seats) are racking up 900k+ bookmarks on Xiaohongshu pet-cleaning feeds, replacing ugly wooden T-handles that snag upholstery.",
+    "bundleHack": "Pet owners hate hunting for one lint tool across rooms and cars. Sell as the 'Whole-Home 3-Pack Fur Rescue Set' (Living Room Couch + Car Trunk + Bedroom, 3 coordinated matte colorways, 132g total). Estimated $6.80 bundle landed vs. $24.99 retail yields $18.19 gross margin.",
+    "riskCheck": "Solid matte ABS handle with recessed copper micro-teeth and molded silicone squeegee—zero battery, zero liquid, zero magnet, practically unbreakable in poly mailers. Include a clear 1-line fabric tip ('Use the silicone edge on delicate knits; micro-teeth on rugs, car carpets, and tight-weave sofas') to prevent snag complaints.",
+    "viralHookScript": "[0–3s Tight close-up on a dark sofa cushion that looks clean—one slow swipe pulls up a thick, wildly satisfying ribbon of trapped white cat fur]\nText Overlay: \"I thought my vacuum got all the cat hair until I swiped this $4 wand once...\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-020",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-020"
+  },
+  "translations": {
+    "es": {
+      "title": "Raspador Reutilizable Doble Borde Quita Pelo de Mascotas",
+      "shortSummary": "Varita portátil sin repuestos adhesivos que combina micro-dientes de cobre y borde de silicona para levantar pelo incrustado de sofás y alfombras en una pasada.",
+      "highlights": ["1 Pasada Satisfactoria", "Sin Rollos Adhesivos", "Pack 3 Zonas"],
+      "intelligence": {
+        "chinaSignal": "Los raspadores minimalistas mate de doble borde (silicona suave para telas delicadas + micro-dientes de cobre para alfombras y autos) superan los 900k guardados en Xiaohongshu, reemplazando los viejos mangos de madera toscos.",
+        "bundleHack": "Los dueños de mascotas nunca quieren mover un solo cepillo entre casa y auto. Ofrécelo como 'Set Rescate de Pelo 3 Piezas' (Sofá + Auto + Dormitorio, 132g totales). $6.80 puesto frente a $24.99 dejan $18.19 de margen bruto.",
+        "riskCheck": "Mango ABS mate con micro-dientes de cobre y borde de silicona: cero batería, cero líquido y cero imán. Agrega una nota breve recomendando el lado de silicona en tejidos delicados para evitar quejas.",
+        "viralHookScript": "[0–3s Primer plano de un sofá oscuro que parece limpio: una sola pasada lenta levanta una tira enorme y súper satisfactoria de pelo de gato]\nText Overlay: \"I thought my vacuum got all the cat hair until I swiped this $4 wand once...\""
+      }
+    },
+    "zh": {
+      "title": "双面免撕纸宠物沙发地毯刮毛神器",
+      "shortSummary": "无需更换粘毛纸的极简双刃刮毛棒：一面细密铜齿强力刮起地毯/车座深层猫狗毛，一面软硅胶呵护针织衣物，一刮成条极度解压。",
+      "highlights": ["一刮成条超解压", "零粘毛纸耗材", "全屋车载 3 件套"],
+      "intelligence": {
+        "chinaSignal": "小红书养宠清洁合集收藏破 90 万的新一代莫兰迪双面刮毛棒，升级了老式木柄刮毛器笨重易勾丝的痛点，视觉「脏→净」前后反差极大，极易跑出自然流爆款。",
+        "bundleHack": "养宠家庭客厅沙发、卧室地毯、汽车后座都需要常备。组合成「全屋 + 车载 3 件除毛套装」（鼠尾草绿/奶油米/炭黑，总重仅 132g），合包到手约 $6.80，定价 $24.99 毛利高达 $18.19。",
+        "riskCheck": "一体哑光 ABS 手柄配精密铜齿与软硅胶刮边，零电池、零液体、零磁铁，运输零破损。详情页写清「精细针织用硅胶边，地毯/沙发/汽车绒面用铜齿边」即可大幅降低勾丝退货。",
+        "viralHookScript": "[0–3s 紧贴深色看似干净的沙发垫特写：轻轻一刮瞬间卷起一整条厚实猫毛，视觉反差拉满]\nText Overlay: \"I thought my vacuum got all the cat hair until I swiped this $4 wand once...\""
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "019",
+  "slug": "cnc-magnetic-ratchet-haptic-slider",
+  "title": "CNC Metal Magnetic Ratchet Haptic Slider",
+  "shortSummary": "Machined two-plate pocket EDC fidget slider with crisp metallic magnetic ratcheting clicks built for close-mic ASMR Reels and 2-pack collector bundles.",
+  "category": "Desk & EDC",
+  "saturation": "Untapped",
+  "imageUrl": "/images/drops/019-cnc-magnetic-ratchet-haptic-slider.jpg",
+  "photoSource": "nano_banana_ref",
+  "sopScore": 91,
+  "sourcingChannel": "Monday Radar Scout (2026-12-21)",
+  "gallery": [],
+  "publishedAt": "2026-12-21T08:00:00Z",
+  "highlights": ["Crisp Metal ASMR", "48g CNC Pocket EDC", "2-Pack Collector Set"],
+  "specs": {
+    "weightGrams": 48,
+    "bundlePackSize": 2,
+    "bundleWeightGrams": 96,
+    "hasBattery": false,
+    "hasLiquid": false,
+    "hasMagnet": true,
+    "estProductCostUsd": 2.15,
+    "estShippingUsd": 2.7,
+    "estLandedCostUsd": 4.85,
+    "estBundleLandedCostUsd": 9.0,
+    "recommendedBundlePriceUsd": 28.99,
+    "estGrossMarginUsd": 19.99
+  },
+  "intelligence": {
+    "chinaSignal": "Over 1.6M combined likes across Douyin EDC and desktop fidget channels in the past 14 days as affordable zinc-aluminum CNC molds drop unit factory cost under $2.20. Western boutique EDC brands still charge $65–$120 for titanium sliders, creating an enormous perceived-value gap.",
+    "bundleHack": "Sell as the 'Dual-Finish Desk & Pocket EDC Pair (2-Pack)' (Gunmetal Titanium-Gray + Brushed Matte Black with Brass Chamfer, 96g total). Combined landed cost sits around $9.00 vs. $28.99 retail—delivering $19.99 gross margin while undercutting $80 boutique EDC sliders by 65%.",
+    "riskCheck": "Machined alloy plates with small recessed internal neodymium magnets and smooth PTFE glide pads—zero battery, zero liquid, zero brand trademarks on clean grooved industrial shells. Route orders via a magnetic small-packet air line (+$0.40/order).",
+    "viralHookScript": "[0–3s Close-mic macro shot, zero talking: thumb snaps metallic slider diagonally 6 times in a rapid metallic ratchet rhythm]\nText Overlay: \"Why people are paying $90 for pocket metal sliders when this 2-pack sounds identical...\""
+  },
+  "affiliateSlugs": {
+    "cj": "cj-019",
+    "zendrop": "zendrop",
+    "autods": "autods",
+    "minea": "minea",
+    "aliexpress": "ae-019"
+  },
+  "translations": {
+    "es": {
+      "title": "Slider Magnético Háptico CNC de Metal para Bolsillo",
+      "shortSummary": "Deslizador metálico EDC de dos placas con clics magnéticos nítidos, ideal para Reels ASMR de micrófono cercano y packs coleccionables de 2 uds.",
+      "highlights": ["ASMR Metálico Nítido", "48g EDC CNC", "Set Doble Coleccionista"],
+      "intelligence": {
+        "chinaSignal": "Más de 1.6M de likes acumulados en canales EDC de Douyin en 14 días gracias a nuevos moldes de aleación CNC por debajo de $2.20 de fábrica. En Occidente las marcas boutique aún cobran $65–$120 por sliders de titanio, dejando una enorme brecha de valor percibido.",
+        "bundleHack": "Véndelo como 'Par EDC Escritorio y Bolsillo (Pack de 2)' (Gris Titanio + Negro Mate con bisel latón, 96g totales). El costo puesto combinado ronda $9.00 frente a $28.99 de venta: $19.99 de margen bruto.",
+        "riskCheck": "Placas de aleación mecanizada con pequeños imanes de neodimio internos: cero batería, cero líquido y sin logotipos registrados. Envíalo por línea aérea magnética (+$0.40/pedido).",
+        "viralHookScript": "[0–3s Plano macro con micrófono cerca, sin hablar: el pulgar desliza las placas metálicas 6 veces con un clic mecánico rítmico]\nText Overlay: \"Why people are paying $90 for pocket metal sliders when this 2-pack sounds identical...\""
+      }
+    },
+    "zh": {
+      "title": "CNC 金属磁吸机械棘轮解压推牌",
+      "shortSummary": "双滑板精密金属口袋 EDC 解压推牌，近麦清脆金属咔哒声极具成瘾性，精准对标欧美高溢价手工推牌市场。",
+      "highlights": ["清脆金属 ASMR", "48g 精密 EDC", "双色玩家 2 件套"],
+      "intelligence": {
+        "chinaSignal": "近 14 天抖音 EDC 与桌搭解压频道累计点赞破 160 万，阳江/深圳锌铝合金 CNC 量产版把工厂单价打到 $2.20 以内。欧美手工钛合金推牌仍动辄卖 $65–$120，价值感落差极大。",
+        "bundleHack": "包装成「桌面 + 口袋双色玩家套装（2 件装）」（钛灰 + 磨砂黑黄铜倒角，两件仅重 96g）。合包到手成本约 $9.00，售价 $28.99 即可稳拿 $19.99 毛利。",
+        "riskCheck": "CNC 合金机身内置小颗钕磁铁与顺滑特氟龙垫片，零电池、零液体、无专利花纹侵权风险。发货需选弱磁航空小包专线（每单约增 $0.40）。",
+        "viralHookScript": "[0–3s 近麦微距特写，全程不说话：大拇指快速斜推金属双板发出连续 6 声清脆机械棘轮咔哒声]\nText Overlay: \"Why people are paying $90 for pocket metal sliders when this 2-pack sounds identical...\""
+      }
+    }
+  }
+}
