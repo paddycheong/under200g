@@ -269,6 +269,58 @@ export const AFFILIATE_LINKS: Record<string, AffiliateTarget> = {
     label: "AliExpress — Drop #020",
     matchType: "search_fallback",
   },
+
+  "cj-021": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #021",
+    matchType: "sourcing_portal",
+  },
+  "ae-021": {
+    url: "https://www.aliexpress.com/w/wholesale-magnetic-ratchet-fidget-ring-knurled.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #021",
+    matchType: "search_fallback",
+  },
+
+  "cj-022": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #022",
+    matchType: "sourcing_portal",
+  },
+  "ae-022": {
+    url: "https://www.aliexpress.com/w/wholesale-door-hanging-elastic-cat-teaser-toy.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #022",
+    matchType: "search_fallback",
+  },
+
+  "cj-023": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #023",
+    matchType: "sourcing_portal",
+  },
+  "ae-023": {
+    url: "https://www.aliexpress.com/w/wholesale-hidden-magnetic-alloy-parking-number-plate.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #023",
+    matchType: "search_fallback",
+  },
+
+  "cj-024": {
+    url: "https://cjdropshipping.com/sourcing",
+    partner: "CJdropshipping",
+    label: "CJdropshipping — Drop #024",
+    matchType: "sourcing_portal",
+  },
+  "ae-024": {
+    url: "https://www.aliexpress.com/w/wholesale-3d-printed-gear-ball-fidget-sphere.html",
+    partner: "AliExpress",
+    label: "AliExpress — Drop #024",
+    matchType: "search_fallback",
+  },
 };
 
 function getEnvGlobalUrl(key: GlobalAffiliateKey): string | null {

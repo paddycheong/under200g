@@ -13,6 +13,10 @@ import drop8 from "@/content/drops/017-cat-boss-gold-chain-retro-shades-prop-kit
 import drop9 from "@/content/drops/018-universal-inertia-drift-dashboard-swivel-mount.json";
 import drop10 from "@/content/drops/019-cnc-magnetic-ratchet-haptic-slider.json";
 import drop11 from "@/content/drops/020-reusable-pet-hair-scraper-wand.json";
+import drop12 from "@/content/drops/021-knurled-ratchet-magnetic-fidget-ring.json";
+import drop13 from "@/content/drops/022-doorframe-bungee-self-play-cat-teaser.json";
+import drop14 from "@/content/drops/023-hidden-magnetic-slide-parking-plate.json";
+import drop15 from "@/content/drops/024-interlocking-gear-ball-fidget-sphere.json";
 
 export const BUNDLED_DROPS: DropProduct[] = [
   drop0 as unknown as DropProduct,
@@ -27,4 +31,8 @@ export const BUNDLED_DROPS: DropProduct[] = [
   drop9 as unknown as DropProduct,
   drop10 as unknown as DropProduct,
   drop11 as unknown as DropProduct,
+  drop12 as unknown as DropProduct,
+  drop13 as unknown as DropProduct,
+  drop14 as unknown as DropProduct,
+  drop15 as unknown as DropProduct,
 ];
