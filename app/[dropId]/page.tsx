@@ -26,5 +26,5 @@ export default async function DropShortIdRedirectPage({
     notFound();
   }
 
-  redirect(`/drops/${drop.slug}`);
+  redirect(`/drops/${drop.slug}/`);
 }

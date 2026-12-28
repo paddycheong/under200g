@@ -35,8 +35,16 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const DEFAULT_BING_VERIFICATION = "7C3E401AE51965F6C3CFEC5288CF4BA4";
+const DEFAULT_CF_ANALYTICS_TOKEN = "1ad1714f95d444d0bf36a816d4a3ab21";
+
 const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim();
-const bingVerification = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
+const rawBingVerification = process.env.NEXT_PUBLIC_BING_VERIFICATION;
+const bingVerification = (
+  rawBingVerification !== undefined
+    ? rawBingVerification
+    : DEFAULT_BING_VERIFICATION
+).trim();
 
 const DEFAULT_OG_IMAGE = {
   url: "/images/og-cover.jpg",
@@ -109,7 +117,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim();
-  const cfAnalyticsToken = process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN?.trim();
+  const rawCfAnalyticsToken = process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN;
+  const cfAnalyticsToken = (
+    rawCfAnalyticsToken !== undefined
+      ? rawCfAnalyticsToken
+      : process.env.NODE_ENV === "production"
+        ? DEFAULT_CF_ANALYTICS_TOKEN
+        : ""
+  ).trim();
   const drops = getAllDrops();
   const quickSearchItems = drops.map((drop) => ({
     id: drop.id,

@@ -6,7 +6,7 @@
     "dev": "next dev",
     "sync:drops": "node scripts/sync-drops-manifest.mjs",
     "prebuild": "node scripts/sync-drops-manifest.mjs",
-    "build": "next build",
+    "build": "node scripts/build.mjs",
     "build:pages": "node scripts/build-github-pages.mjs",
     "start": "next start",
     "lint": "next lint",
@@ -14,9 +14,9 @@
     "validate:drops": "node scripts/validate-drops.mjs",
     "source:auto": "node scripts/auto-source-cj.mjs",
     "source:dry-run": "node scripts/auto-source-cj.mjs --dry-run",
-    "cf:build": "node scripts/sync-drops-manifest.mjs && opennextjs-cloudflare build",
-    "cf:preview": "node scripts/sync-drops-manifest.mjs && opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "cf:deploy": "node scripts/sync-drops-manifest.mjs && opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+    "cf:build": "node scripts/build-cf.mjs",
+    "cf:preview": "node scripts/build-cf.mjs && opennextjs-cloudflare preview",
+    "cf:deploy": "node scripts/build-cf.mjs && opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "@google/genai": "^3.7.0",
